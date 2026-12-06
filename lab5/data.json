@@ -1,0 +1,36 @@
+{
+  "/specs": {
+    "get": {
+      "data": [
+        {
+          "model": "Commodore 64",
+          "cpu": "MOS Technology 6510 (0,9 или 1,023 МГц)",
+          "ram": "64 КБ",
+          "year": 1982,
+          "price": "$595"
+        },
+        {
+          "model": "ZX Spectrum",
+          "cpu": "Zilog Z80A (3.5 МГц)",
+          "ram": "16 КБ",
+          "year": 1982,
+          "price": "£125"
+        },
+        {
+          "model": "IBM PC 5150",
+          "cpu": "Intel 8088 (4.77 МГц)",
+          "ram": "16 КБ",
+          "year": 1981,
+          "price": "$1 565"
+        }
+      ]
+    }
+  },
+  "/requests": {
+    "post": {
+      "data": {
+        "status": "ok"
+      }
+    }
+  }
+}
